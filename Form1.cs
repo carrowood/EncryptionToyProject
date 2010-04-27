@@ -37,7 +37,7 @@ namespace EncryptionToyProject
                     file1.Close();
 
                     System.IO.StreamWriter file2 = new System.IO.StreamWriter(".\\keyPubPriv-" + ticks + ".txt");
-                    file2.WriteLine(keyPub);
+                    file2.WriteLine(keyPubPriv);
                     file2.Close();
                 }
             }
